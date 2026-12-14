@@ -6,11 +6,11 @@ export const jaData: ResumeData = {
     title: "ソフトウェアエンジニア",
     email: "alltimelow2011@gmail.com",
     linkedin: "https://www.linkedin.com/in/hisaki-tomita-200750287/",
-    github: "https://github.com/tomitahisaki"
+    github: "https://github.com/HisakeyT"
   },
   summary: {
     title: "概要",
-    content: "Webアプリケーション開発を中心に、バックエンド開発・DB設計・API設計に従事。Ruby on Rails を用いた業務システム開発経験が多く、学習塾向け会員サイトのリプレイスや基幹システム連携API開発、物流業界向け業務システム開発、ECサイト運用・保守など、複数のプロダクト開発に携わる。React / TypeScript を利用したフロントエンド開発経験もあり、フルスタックに対応可能。「できない理由より、やれる方法を考える」を大切にし、ユーザーや運用担当者がより良い体験を得られるよう、改善活動を継続している。不明瞭な仕様については積極的に相談・整理を行い、開発手戻りを減らしながら開発を進めることを意識している。また、タスク分割や設計にも主体的に関わり、レビューしやすい適切な粒度でのプルリクエスト作成を心がけている。現在は設計・CSについて学習・開発を進めており、業務外では技術ブログ執筆や Raspberry Pi を利用した個人開発など、継続的な学習にも取り組んでいる。",
+    content: "2026年6月より株式会社フォトシンスに在籍し、現在はGoとTypeScriptを使用。Webアプリケーション開発を中心に、バックエンド開発・DB設計・API設計に従事。Ruby on Rails を用いた業務システム開発経験が多く、学習塾向け会員サイトのリプレイスや基幹システム連携API開発、物流業界向け業務システム開発、ECサイト運用・保守など、複数のプロダクト開発に携わる。React / TypeScript を利用したフロントエンド開発経験もあり、フルスタックに対応可能。「できない理由より、やれる方法を考える」を大切にし、ユーザーや運用担当者がより良い体験を得られるよう、改善活動を継続している。不明瞭な仕様については積極的に相談・整理を行い、開発手戻りを減らしながら開発を進めることを意識している。また、タスク分割や設計にも主体的に関わり、レビューしやすい適切な粒度でのプルリクエスト作成を心がけている。現在は設計・CSについて学習・開発を進めており、業務外では技術ブログ執筆や Raspberry Pi を利用した個人開発など、継続的な学習にも取り組んでいる。",
   },
   skills: {
     title: "スキル",
@@ -54,7 +54,8 @@ export const jaData: ResumeData = {
       {
         name: "技術スタック",
         items: [
-          "バックエンド: Ruby on Rails, Python, Golang",
+          "現在の使用言語: Go, TypeScript",
+          "バックエンド: Go, Ruby on Rails, Python",
           "フロントエンド: React, Vue.js, TypeScript",
           "データベース: MySQL",
           "インフラ・ツール: Docker, GitHub, GitHub Actions, Slack, Figma",
@@ -71,6 +72,15 @@ export const jaData: ResumeData = {
       achievements: "実績"
     },
     experiences: [
+      {
+        company: "株式会社フォトシンス",
+        position: "ソフトウェアエンジニア",
+        period: "2026/06 - 現在",
+        overview: "株式会社ウィルドから転職し、2026年6月に入社。現在はGoとTypeScriptを使用。",
+        technologies: ["Go", "TypeScript"],
+        responsibilities: [],
+        achievements: []
+      },
       {
         company: "株式会社WYRD",
         position: "Webエンジニア",
@@ -128,7 +138,7 @@ export const jaData: ResumeData = {
         url: "https://hisakit.hatenablog.com/",
         items: [
           {
-            title: "「はじめてのAST」〜parserとRubocopで構文木を学ぶ〜",
+            title: "「はじめてのAST」〜parserとRuboCopで構文木を学ぶ〜",
             url: "https://hisakit.hatenablog.com/entry/2025/07/07/182625"
           },
           {
@@ -151,7 +161,7 @@ export const jaData: ResumeData = {
         name: "個人開発",
         items: [
           {
-            title: "IoT温湿度管理システム(開発中) - Raspberry Piとセンサーを使った温湿度管理システム (Python, Golang, React)",
+            title: "IoT温湿度管理システム(開発中) - Raspberry Piとセンサーを使った温湿度管理システム (Python, Go, React)",
             url: "https://github.com/tomitahisaki/device-platform"
           },
           {

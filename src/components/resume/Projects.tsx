@@ -36,7 +36,7 @@ export const Projects: React.FC<ProjectsProps> = ({ data }) => {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div>
+              {exp.responsibilities.length > 0 && <div>
                 <h4 className="text-sm font-semibold text-gray-800 mb-2">{data.labels.responsibilities}</h4>
                 <ul className="list-disc ml-5 space-y-1">
                   {exp.responsibilities.map((resp, respIndex) => (
@@ -45,9 +45,9 @@ export const Projects: React.FC<ProjectsProps> = ({ data }) => {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </div>}
 
-              <div>
+              {exp.achievements.length > 0 && <div>
                 <h4 className="text-sm font-semibold text-gray-800 mb-2">{data.labels.achievements}</h4>
                 <ul className="list-disc ml-5 space-y-1">
                   {exp.achievements.map((achievement, achIndex) => (
@@ -56,7 +56,7 @@ export const Projects: React.FC<ProjectsProps> = ({ data }) => {
                     </li>
                   ))}
                 </ul>
-              </div>
+              </div>}
             </div>
           </div>
         ))}

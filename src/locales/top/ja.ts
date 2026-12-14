@@ -74,11 +74,11 @@ export const jaTopData: TopData = {
       },
       {
         title: '音楽',
-        description: 'Hi-STANDARDから影響を受け、ベースを始めました。様々なジャンルにはまり、Bon Jovi/Slipknot/AllTimeLowなどの洋楽ロックから、ELLEGARDEN/ONE OK ROCKなどの邦楽ロックまで幅広く聴いています。最近なぜかKpopを聴き始めました。',
+        description: 'Hi-STANDARDから影響を受け、ベースを始めました。様々なジャンルにはまり、Bon Jovi/Slipknot/All Time Lowなどの洋楽ロックから、ELLEGARDEN/ONE OK ROCKなどの邦楽ロックまで幅広く聴いています。最近なぜかK-popを聴き始めました。',
       },
       {
         title: 'モーニング・カフェ巡り',
-        description: '出身が東海地方なこともあり、モーニング文化好きです。妻とよくモーニング巡りをしていました。子供が生まれてからはいけてません。',
+        description: '出身が東海地方なこともあり、モーニング文化が好きです。妻とよくモーニング巡りをしていました。子供が生まれてからは行けていません。',
       },
       {
         title: '麻雀',
@@ -86,7 +86,7 @@ export const jaTopData: TopData = {
       },
       {
         title: '読書',
-        description: '技術書を読むことも好きですが、エッセイや小説も好きですね。角川文庫を結構呼んでいました。',
+        description: '技術書を読むことも好きですが、エッセイや小説も好きですね。角川文庫を結構読んでいました。',
       },
       {
         title: 'エンジニアリング',
@@ -111,7 +111,7 @@ export const jaTopData: TopData = {
       },
       {
         title: '音楽',
-        description: 'Hi-STANDARDは神様、Bonjovi/AllTimeLow/SimplePlan/ELLEGARDENは青春。レッチリ/マキシマムザホルモンはベーシストの憧れ'
+        description: 'Hi-STANDARDは神様、Bon Jovi/All Time Low/Simple Plan/ELLEGARDENは青春。レッチリ/マキシマムザホルモンはベーシストの憧れ'
       },
       {
         title: '本',

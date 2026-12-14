@@ -19,8 +19,8 @@ export default defineConfig({
     sourcemap: false,
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        resume: resolve(__dirname, 'resume/index.html'),
+        main: resolve(import.meta.dirname, 'index.html'),
+        resume: resolve(import.meta.dirname, 'resume/index.html'),
       },
     },
   },

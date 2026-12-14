@@ -1,37 +1,81 @@
-- [経歴書](https://tomitahisaki.github.io/)
+# 冨田久樹のポートフォリオ・職務経歴書
 
-# 概要
+React・TypeScript・Vite・Tailwind CSSで構築し、GitHub Pagesで公開しています。
 
-このサイトは、GitHub Pagesを使用して公開しています。
-GitHub Pagesは、GitHubリポジトリに格納されているファイルをそのままWebページとして公開することができるサービスです。
+- 公開サイト: https://hisakeyt.github.io/
+- 職務経歴書（日英切替）: https://hisakeyt.github.io/resume/
 
-このページは、経歴を公開しており、以下の項目について記載しています。
-- 基本情報
-- スキル
-- 職務経歴
-- 資格
+## ローカルで起動する
 
-また、このサイトではGitHub Workflowsを使用して、経歴書を自動的にPDF形式で保存します。これにより、最新の経歴書を常にPDF形式でダウンロードすることが可能です。
+Node.js **26.15.0**（`.node-version`参照）とnpmを用意してください。
 
-## PDF保存について
+```sh
+npm ci
+npm run dev
+```
 
-GitHub Workflowsは以下のタイミングでPDF保存が実施されます。
+トップページは http://localhost:5173/ 、職務経歴書は http://localhost:5173/resume/ で確認できます。ソースの変更は自動で反映されます。終了は `Ctrl+C` です。
 
-- `main`ブランチへのプッシュ時
-- ワークフローの手動実行時
+## Dockerで起動する
 
-# デプロイ方法
+Docker EngineとDocker Compose（Docker Desktopでも可）が必要です。ホストへのNode.jsのインストールは不要です。
 
-GitHub Pagesを使用してデプロイしています。
+```sh
+docker compose up --build
+```
 
-デプロイ方法は、下記になります。
+http://localhost:5173/ と http://localhost:5173/resume/ にアクセスします。ソースはマウントされ、変更が自動で反映されます。依存関係は専用ボリュームに保存されます。
 
-1. GitHubでリポジトリを作成する
-2. ローカルにリポジトリをクローンする
-3. ファイルを編集する
-4. GitHub Pagesの設定を行う(参考リンクを参照)
-5. プッシュする
+終了する場合:
 
-# 参考リンク
+```sh
+docker compose down
+```
 
-- GitHub Pages サイトを作成する - https://docs.github.com/ja/pages/getting-started-with-github-pages/creating-a-github-pages-site
+依存関係を更新した場合は、イメージと依存関係のボリュームを作り直してください。
+
+```sh
+docker compose down --volumes
+docker compose up --build
+```
+
+DockerでLint・ビルドを実行する場合（ブラウザーテストは下記のローカル手順を使用）:
+
+```sh
+docker compose run --rm web npm run lint
+docker compose run --rm web npm run build
+```
+
+## 検証・ビルド
+
+```sh
+npm run lint
+npx playwright install chromium
+npm test
+npm run build
+npm run preview
+```
+
+ビルド結果は `dist/` に出力されます。プレビューは http://localhost:4173/ で確認できます。
+
+## 内容の更新
+
+- トップページ: `src/locales/top/ja.ts`
+- 日本語の職務経歴書: `src/locales/resume/ja.ts`
+- 英語の職務経歴書: `src/locales/resume/en.ts`
+
+職務経歴書の印刷ボタンから、ブラウザーの印刷機能でPDFとして保存できます。
+
+## 依存関係の更新
+
+```sh
+npm run deps:check
+npm run deps:update
+npm run deps:audit
+```
+
+更新後はLint・テスト・ビルドと画面の表示を確認してください。
+
+## デプロイ
+
+`main`へのプッシュ、またはDeployワークフローの手動実行で、ビルドした `dist/` をGitHub Pagesへデプロイします。リポジトリのSettings → Pagesで、公開元をGitHub Actionsに設定してください。
