@@ -7,6 +7,8 @@ export interface TimelineItem {
 export interface ListItem {
   title: string;
   description: string;
+  tags?: string[];
+  link?: LinkItem;
 }
 
 export interface LinkItem {
@@ -23,15 +25,7 @@ export interface TopData {
     title: string;
     timeline: TimelineItem[];
   };
-  travel: {
-    title: string;
-    content: string[];
-  };
   interests: {
-    title: string;
-    items: ListItem[];
-  };
-  inspirations: {
     title: string;
     items: ListItem[];
   };
