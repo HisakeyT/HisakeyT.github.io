@@ -10,7 +10,7 @@ test('トップから職務経歴書へ移動し、言語を切り替えて保�
   await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
   await expect(page.getByRole('heading', { name: '株式会社フォトシンス | ソフトウェアエンジニア', exact: true })).toBeVisible();
   await expect(page.getByText('2026/06 - 現在', { exact: true }).first()).toBeVisible();
-  const jaLanguages = page.getByRole('heading', { name: '現在の使用言語', exact: true }).locator('..');
+  const jaLanguages = page.getByRole('heading', { name: '言語・フレームワーク', exact: true }).locator('..');
   await expect(jaLanguages.getByText('Go', { exact: true })).toBeVisible();
   await expect(jaLanguages.getByText('TypeScript', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Switch to English' }).click();
@@ -18,7 +18,7 @@ test('トップから職務経歴書へ移動し、言語を切り替えて保�
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(page.getByRole('heading', { name: 'Photosynth Inc. | Software Engineer', exact: true })).toBeVisible();
   await expect(page.getByText('June 2026 - Present', { exact: true }).first()).toBeVisible();
-  const enLanguages = page.getByRole('heading', { name: 'Current languages', exact: true }).locator('..');
+  const enLanguages = page.getByRole('heading', { name: 'Languages & Frameworks', exact: true }).locator('..');
   await expect(enLanguages.getByText('Go', { exact: true })).toBeVisible();
   await expect(enLanguages.getByText('TypeScript', { exact: true })).toBeVisible();
   await page.reload();
