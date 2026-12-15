@@ -1,6 +1,5 @@
 import { TopData } from '../../types/top';
 import { SectionTitle } from './SectionTitle';
-import { Card } from './Card';
 import { ItemCard } from './ItemCard';
 import { TimelineCard } from './TimelineCard';
 import { GitHubIcon, LinkedInIcon, EmailIcon, XIcon, HatenaIcon } from '../shared/Icons';
@@ -102,36 +101,12 @@ export function Top({ data }: TopProps) {
               </div>
             </section>
 
-            {/* Travel Section */}
-            <section>
-              <SectionTitle>{data.travel.title}</SectionTitle>
-              <div className="ml-4">
-                <Card padding="large">
-                  <div className="space-y-1 text-gray-600 leading-relaxed">
-                    {data.travel.content.map((line, index) => (
-                      <p key={index}>{line}</p>
-                    ))}
-                  </div>
-                </Card>
-              </div>
-            </section>
-
             {/* Interests Section */}
-            <section>
+            <section className="pb-8">
               <SectionTitle>{data.interests.title}</SectionTitle>
               <div className="space-y-3 ml-4">
-                {data.interests.items.map((item, index) => (
-                  <ItemCard key={index} title={item.title} description={item.description} />
-                ))}
-              </div>
-            </section>
-
-            {/* Inspirations Section */}
-            <section className="pb-8">
-              <SectionTitle>{data.inspirations.title}</SectionTitle>
-              <div className="space-y-3 ml-4">
-                {data.inspirations.items.map((item, index) => (
-                  <ItemCard key={index} title={item.title} description={item.description} />
+                {data.interests.items.map(item => (
+                  <ItemCard key={item.title} {...item} />
                 ))}
               </div>
             </section>

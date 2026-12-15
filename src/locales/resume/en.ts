@@ -6,11 +6,11 @@ export const enData: ResumeData = {
     title: "Software Engineer",
     email: "alltimelow2011@gmail.com",
     linkedin: "https://www.linkedin.com/in/hisaki-tomita-200750287/",
-    github: "https://github.com/tomitahisaki"
+    github: "https://github.com/HisakeyT"
   },
   summary: {
     title: "Summary",
-    content: "Focused on web application development, specializing in backend development, database design, and API design. Extensive experience in business system development using Ruby on Rails, including redevelopment of membership sites for tutoring services, core system integration API development, logistics industry business system development, and e-commerce site operation and maintenance. Also experienced in frontend development using React / TypeScript, capable of full-stack development. Value the principle of \"thinking about what can be done rather than why it can't be done,\" continuously working on improvements to provide better experiences for users and operators. Actively consult and clarify unclear specifications to minimize development setbacks. Proactively involved in task breakdown and design, striving to create pull requests with appropriate granularity for easier review. Currently studying and developing design and computer science fundamentals, and outside of work, engaging in continuous learning through technical blog writing and personal projects using Raspberry Pi.",
+    content: "Since June 2026, I have been developing web applications using Go and TypeScript at Photosynth Inc. My experience centers on backend development and spans database and API design through frontend development. I have worked on multiple products, including business systems built with Ruby on Rails, replacements of existing systems, and integrations with external systems. I prioritize the perspectives of users and operators and take an active role in clarifying requirements, solving problems, designing systems, and breaking down tasks. Beyond implementing features, I focus on improving software quality and the user experience.",
   },
   skills: {
     title: "Skills",
@@ -54,8 +54,7 @@ export const enData: ResumeData = {
       {
         name: "Tech Stack",
         items: [
-          "Backend: Ruby on Rails, Python, Golang",
-          "Frontend: React, Vue.js, TypeScript",
+          "Languages & Frameworks: Go, TypeScript, Ruby on Rails, Python, React, Vue.js",
           "Database: MySQL",
           "Infrastructure & Tools: Docker, GitHub, GitHub Actions, Slack, Figma",
           "Development Methodology: GitHub Flow, Agile Development, Scrum"
@@ -71,6 +70,21 @@ export const enData: ResumeData = {
       achievements: "Achievements"
     },
     experiences: [
+      {
+        company: "Photosynth Inc.",
+        position: "Software Engineer",
+        period: "June 2026 - Present",
+        overview: "Developing core HESaaS products and products that integrate with external services.",
+        technologies: ["Go", "TypeScript", "React", "Vue.js"],
+        responsibilities: [
+          "Frontend development for core products",
+          "Development of products that integrate with external services"
+        ],
+        achievements: [
+          "Frontend migration from Vue to React for a core product",
+          "Architecture migration for a product that integrates with external services"
+        ]
+      },
       {
         company: "WYRD Inc.",
         position: "Web Engineer",
@@ -106,7 +120,7 @@ export const enData: ResumeData = {
       {
         name: "Education",
         items: [
-          "Bachelor of Science and Technology, Information Engineering, Meijo University (April 2010 - March 2014, Aichi, Japan)"
+          "Department of Environmental Science and Technology, Faculty of Science and Technology, Meijo University (April 2011 - March 2015, Aichi, Japan)"
         ]
       },
       {
@@ -128,7 +142,7 @@ export const enData: ResumeData = {
         url: "https://hisakit.hatenablog.com/",
         items: [
           {
-            title: "First Steps with AST - Learning syntax trees through parser and Rubocop",
+            title: "First Steps with AST - Learning syntax trees through parser and RuboCop",
             url: "https://hisakit.hatenablog.com/entry/2025/07/07/182625"
           },
           {
@@ -151,7 +165,7 @@ export const enData: ResumeData = {
         name: "Personal Development",
         items: [
           {
-            title: "IoT Temperature & Humidity Management System (In Development) - Temperature and humidity management using Raspberry Pi (Python, Golang, React)",
+            title: "IoT Temperature & Humidity Management System (In Development) - Temperature and humidity management using Raspberry Pi (Python, Go, React)",
             url: "https://github.com/tomitahisaki/device-platform"
           },
           {

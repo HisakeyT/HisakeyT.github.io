@@ -7,7 +7,7 @@ Always reference these instructions first and fallback to search or bash command
 ## Working Effectively
 
 Bootstrap, build, and test the repository:
-- Node.js 20+ is required. The project uses npm as the package manager.
+- Node.js 26.15.0 (see `.node-version`) is required. The project uses npm as the package manager.
 - `npm install` -- installs dependencies in ~15 seconds. NEVER CANCEL.
 - `npx tsc --noEmit` -- validates TypeScript compilation without output in ~2 seconds.
 - `npm run build` -- builds production bundle in ~4 seconds. NEVER CANCEL. Set timeout to 60+ seconds.
@@ -135,6 +135,6 @@ When working on this project:
 - **TypeScript**: 5.8.3 with strict mode enabled
 - **Vite**: 7.0.6 for development server and building
 - **TailwindCSS**: 4.1.11 for utility-first styling
-- **Node.js**: 20+ required for development
+- **Node.js**: 26.15.0 required for development
 
 No additional linting, testing, or formatting tools are configured. Code quality is maintained through TypeScript's strict mode and manual code review.
